@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhamed Ziyan — Developer &amp; CS Student</title>
+  <meta name="description" content="Muhamed Ziyan is a Computer Science student and developer turning ideas into digital reality. Explore projects, skills, and get in touch." />
+  <meta name="theme-color" content="#050505" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════ SCROLL PROGRESS ═══════════════════════ -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" id="nav-logo">Ziyan<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link" id="nav-about">About Me</a></li>
+        <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+        <li><a href="#education" class="nav-link" id="nav-education">Education</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="nav-socials">
+          <a href="https://github.com/muhamedziyanpk" target="_blank" rel="noopener" id="nav-github" class="nav-social-icon" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/muhamed-ziyan-pk-72b3b8375" target="_blank" rel="noopener" id="nav-linkedin" class="nav-social-icon" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+        <a href="#contact" class="nav-cta" id="nav-hire">Let's Talk →</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ 3D CANVAS ═══════════════════════ -->
+  <div id="canvas-wrap" class="canvas-wrap">
+    <canvas id="three-canvas"></canvas>
+  </div>
+
+  <!-- ═══════════════════════ SCROLL CONTAINER ═══════════════════════ -->
+  <main id="scroll-container" class="scroll-container">
+
+    <!-- ── SECTION 1 : HERO ── -->
+    <section class="scroll-section hero-section" id="hero" data-beat="hero">
+      <div class="hero-spotlight"></div>
+      <div class="section-inner center">
+        <span class="micro-label" id="hero-label">CS STUDENT · DEVELOPER · PROBLEM SOLVER</span>
+        <h1 class="hero-heading" id="hero-heading">Turning Ideas Into<br/>Digital Reality</h1>
+        <p class="hero-sub" id="hero-sub">Building modern digital experiences through code,<br/>creativity, and innovation.</p>
+        <div class="hero-socials" id="hero-socials">
+          <a href="https://github.com/muhamedziyanpk" target="_blank" rel="noopener" class="hero-social" aria-label="GitHub">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/muhamed-ziyan-pk-72b3b8375" target="_blank" rel="noopener" class="hero-social" aria-label="LinkedIn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+        <a href="#projects" class="hero-cta" id="hero-cta">View My Work ↓</a>
+        <div class="scroll-hint" id="scroll-hint">
+          <span class="scroll-hint-text">Scroll</span>
+          <span class="scroll-hint-line"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 2 : ABOUT ME ── -->
+    <section class="scroll-section about-section" id="about" data-beat="about">
+      <div class="about-grid reveal-group">
+        <div class="about-left">
+          <span class="micro-label">ABOUT ME</span>
+          <h2 class="section-heading">Code is<br/>my craft.</h2>
+        </div>
+        <div class="about-right">
+          <p class="about-text">I'm <strong>Muhamed Ziyan</strong>, a first-year Computer Science student at KTU with an obsession for clean interfaces, logical systems, and the intersection of design and engineering.</p>
+          <p class="about-text">I believe great software emerges from the balance of technical precision and creative ambition. Every project I build is an opportunity to push boundaries — whether it's a conversational AI agent or a pixel-perfect calculator.</p>
+          <p class="about-text">When I'm not coding, I'm exploring new frameworks, contributing to open source, and studying the principles behind the world's best digital products.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">10+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">5+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">1st</span>
+              <span class="stat-label">Year CSE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 3 : SKILLS ── -->
+    <section class="scroll-section skills-section" id="skills" data-beat="skills">
+      <div class="section-center-header reveal-group">
+        <span class="micro-label">EXPERTISE</span>
+        <h2 class="section-heading">Skills &amp;<br/>Technologies</h2>
+        <p class="section-sub">A full-stack toolkit tuned for performance and clarity.</p>
+      </div>
+      <div class="skills-grid reveal-group">
+        <div class="skill-card" id="skill-frontend">
+          <div class="skill-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 class="skill-card-title">Front-end</h3>
+          <div class="skill-card-items">
+            <span>React</span><span>Next.js</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span>
+          </div>
+        </div>
+        <div class="skill-card" id="skill-backend">
+          <div class="skill-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          </div>
+          <h3 class="skill-card-title">Back-end</h3>
+          <div class="skill-card-items">
+            <span>Python</span><span>Flask</span><span>Node.js</span><span>REST APIs</span><span>Databases</span>
+          </div>
+        </div>
+        <div class="skill-card" id="skill-languages">
+          <div class="skill-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <h3 class="skill-card-title">Languages</h3>
+          <div class="skill-card-items">
+            <span>Python</span><span>JavaScript</span><span>TypeScript</span><span>C</span><span>HTML / CSS</span>
+          </div>
+        </div>
+        <div class="skill-card" id="skill-tools">
+          <div class="skill-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3 class="skill-card-title">Tools</h3>
+          <div class="skill-card-items">
+            <span>Git</span><span>GitHub</span><span>VS Code</span><span>Figma</span><span>Linux</span><span>npm</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 4 : PROJECTS ── -->
+    <section class="scroll-section projects-section" id="projects" data-beat="projects">
+      <div class="section-center-header reveal-group">
+        <span class="micro-label">SELECTED WORK</span>
+        <h2 class="section-heading">Projects</h2>
+        <p class="section-sub">Work that speaks for itself.</p>
+      </div>
+      <div class="projects-grid reveal-group">
+        <article class="project-card tilt-card" id="project-ai-chatbot">
+          <div class="project-card-img">
+            <img src="assets/project-chatbot.png" alt="AI Chatbot project screenshot" loading="lazy" />
+          </div>
+          <div class="project-card-body">
+            <span class="project-index">01</span>
+            <h3 class="project-name">AI Chatbot</h3>
+            <div class="project-tech">
+              <span>Python</span><span>NLP</span><span>Flask</span>
+            </div>
+            <p class="project-desc">An intelligent conversational agent powered by natural language processing, delivering fluid human-like interactions.</p>
+            <div class="project-actions">
+              <a href="https://github.com/muhamedziyanpk" target="_blank" rel="noopener" class="project-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </a>
+              <a href="#" class="project-btn project-btn-primary">
+                Live Demo →
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card tilt-card" id="project-calculator">
+          <div class="project-card-img">
+            <img src="assets/project-calculator.png" alt="Calculator project screenshot" loading="lazy" />
+          </div>
+          <div class="project-card-body">
+            <span class="project-index">02</span>
+            <h3 class="project-name">Calculator</h3>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <p class="project-desc">A precision-crafted calculator with buttery animations and pixel-perfect design across every viewport.</p>
+            <div class="project-actions">
+              <a href="https://github.com/muhamedziyanpk/calculator/blob/main/calculator_ziyan%2Findex.html#L1-L46" target="_blank" rel="noopener" class="project-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </a>
+              <a href="#" class="project-btn project-btn-primary">
+                Live Demo →
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ── SECTION 5 : EDUCATION ── -->
+    <section class="scroll-section education-section" id="education" data-beat="education">
+      <div class="section-center-header reveal-group">
+        <span class="micro-label">ACADEMIC JOURNEY</span>
+        <h2 class="section-heading">Education</h2>
+      </div>
+      <div class="timeline reveal-group">
+        <div class="timeline-line"></div>
+        <div class="timeline-item" id="edu-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2024 – Present</span>
+            <h3 class="timeline-title">B.Tech in Computer Science &amp; Engineering</h3>
+            <p class="timeline-institution">APJ Abdul Kalam Technological University (KTU)</p>
+            <p class="timeline-detail">First-year student exploring data structures, algorithms, web development, and AI/ML fundamentals.</p>
+          </div>
+        </div>
+        <div class="timeline-item" id="edu-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2022 – 2024</span>
+            <h3 class="timeline-title">Higher Secondary Education</h3>
+            <p class="timeline-institution">Science Stream — Computer Science</p>
+            <p class="timeline-detail">Built a strong foundation in mathematics, physics, and computer science. Began self-learning programming with Python and web technologies.</p>
+          </div>
+        </div>
+        <div class="timeline-item" id="edu-3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2022</span>
+            <h3 class="timeline-title">Secondary Education</h3>
+            <p class="timeline-institution">SSLC</p>
+            <p class="timeline-detail">Completed secondary education with distinction. Discovered a passion for technology and problem-solving.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 6 : CONTACT ── -->
+    <section class="scroll-section contact-section" id="contact" data-beat="contact">
+      <div class="section-inner center reveal-group">
+        <span class="micro-label">GET IN TOUCH</span>
+        <h2 class="section-heading contact-heading">Let's Build Something<br/>Great Together</h2>
+        <p class="section-sub contact-sub">Open to internships, collaborations,<br/>and interesting problems.</p>
+        <div class="contact-links">
+          <a href="mailto:muhamedziyanpk@gmail.com" class="contact-item" id="contact-email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>muhamedziyanpk@gmail.com</span>
+          </a>
+          <a href="https://github.com/muhamedziyanpk" target="_blank" rel="noopener" class="contact-item" id="contact-github">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.linkedin.com/in/muhamed-ziyan-pk-72b3b8375" target="_blank" rel="noopener" class="contact-item" id="contact-linkedin">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+        <div class="cta-buttons">
+          <a href="mailto:muhamedziyanpk@gmail.com" class="btn btn-primary" id="cta-contact">Get in touch →</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <span class="footer-name">Muhamed Ziyan</span>
+      <span class="footer-copy">© 2026</span>
+      <div class="footer-links">
+        <a href="https://github.com/muhamedziyanpk" target="_blank" rel="noopener" class="footer-link" id="footer-github">GitHub</a>
+        <a href="https://www.linkedin.com/in/muhamed-ziyan-pk-72b3b8375" target="_blank" rel="noopener" class="footer-link" id="footer-linkedin">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
